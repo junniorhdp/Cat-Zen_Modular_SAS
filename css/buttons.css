@@ -1,0 +1,47 @@
+.btn-cta,
+.btn-add {
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all var(--transition-normal);
+}
+
+.btn-cta {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    border-radius: 30px;
+    background-color: var(--verde-bosque);
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 15px rgba(46, 90, 68, 0.2);
+}
+
+.btn-cta:hover {
+    background-color: #1E3D2F;
+    transform: translateY(-2px);
+}
+
+.btn-add {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius-full);
+    background-color: var(--verde-bosque);
+    color: var(--blanco);
+    font-size: 1rem;
+    box-shadow: 0 4px 12px rgba(46, 90, 68, 0.2);
+}
+
+.btn-add:hover {
+    background-color: #1E3D2F;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(46, 90, 68, 0.35);
+}
+
+.btn-add.reserva {
+    background-color: var(--naranja-reserva);
+}

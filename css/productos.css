@@ -1,0 +1,81 @@
+/* =========================================================
+   PRODUCTOS
+========================================================= */
+
+.grid-productos {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    margin-bottom: var(--section-spacing);
+}
+
+.card-producto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid #F0EFEA;
+    background-color: var(--blanco);
+    box-shadow: var(--shadow-soft);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.card-producto:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-heavy);
+}
+
+.badge-categoria {
+    align-self: flex-start;
+    margin-bottom: 0.8rem;
+    padding: 0.3rem 0.9rem;
+    border-radius: 12px;
+    background-color: var(--madera-calida);
+    color: #5D4037;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.card-producto h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    color: var(--verde-bosque);
+}
+
+.precio {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.descripcion-prod {
+    margin-bottom: 1.2rem;
+    color: #555;
+    font-size: 0.95rem;
+    text-align: justify;
+}
+
+.opciones-prod {
+    margin-bottom: 1.5rem;
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius-sm);
+    border-left: 3px solid var(--verde-bosque);
+    background-color: var(--arena-claro);
+    font-size: 0.85rem;
+}
+
+.info-extra-producto {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px dashed var(--verde-claro);
+    border-radius: 10px;
+    background-color: #F4F9F5;
+    font-size: 0.88rem;
+}
+
+.social-proof {
+    display: block;
+    margin-top: 0.6rem;
+    color: var(--verde-bosque);
+    font-size: 0.85rem;
+    font-weight: bold;
+}

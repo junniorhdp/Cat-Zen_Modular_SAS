@@ -1,0 +1,41 @@
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    margin-top: 4rem;
+    padding: 3rem 2rem;
+    border-radius: 12px 12px 0 0;
+    background-color: var(--verde-bosque);
+    color: var(--blanco);
+}
+
+.footer-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-col h4 {
+    margin-bottom: 1rem;
+    color: var(--verde-claro);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-col p {
+    margin-bottom: 0.6rem;
+    color: #EAF2EC;
+    font-size: 0.9rem;
+}
+
+.footer-base {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    color: var(--verde-claro);
+    font-size: 0.85rem;
+}

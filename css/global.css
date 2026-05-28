@@ -1,0 +1,128 @@
+/* =========================================================
+   RESET GENERAL
+========================================================= */
+body{
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--arena-claro);
+    color: var(--texto-oscuro);
+    line-height: 1.7;
+    padding-bottom: 60px;
+    font-family: 'Inter', sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================================
+   TIPOGRAFÍA GLOBAL
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    color: var(--texto-oscuro);
+}
+
+h1 {
+    font-weight: var(--fw-extrabold);
+}
+
+h2 {
+    font-weight: var(--fw-bold);
+}
+
+h3 {
+    font-weight: var(--fw-semibold);
+}
+
+p {
+    line-height: 1.8;
+}
+
+/* =========================================================
+   ELEMENTOS GENERALES
+========================================================= */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =========================================================
+   UTILIDADES
+========================================================= */
+
+.card-base {
+    background-color: var(--blanco);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+}
+
+.section-title {
+    color: var(--verde-bosque);
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    color: var(--gris-ayuda);
+    margin-bottom: 2rem;
+}
+
+/* =========================================================
+   CONTENEDORES
+========================================================= */
+
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* =========================================================
+   LAYOUT PRINCIPAL
+========================================================= */
+
+.main-layout {
+    display: flex;
+    gap: 2rem;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.content-area {
+    flex: 1;
+}

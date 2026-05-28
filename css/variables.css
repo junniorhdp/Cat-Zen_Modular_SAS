@@ -1,0 +1,78 @@
+/* =========================================================
+   VARIABLES GLOBALES
+========================================================= */
+
+:root {
+    /* Paleta principal */
+    --verde-bosque: #2E5A44;
+    --verde-claro: #A9DFBF;
+    --arena-claro: #F9F6F0;
+    --madera-calida: #E8D8C8;
+    --texto-oscuro: #2C3E50;
+    --blanco: #FFFFFF;
+    --gris-ayuda: #7F8C8D;
+    --alerta-naranja: #D35400;
+    --naranja-reserva: #E67E22;
+
+    /* Madera dinámica */
+    --color-madera-base: #D7CCC8;
+    --color-madera-oscura: #8D6E63;
+
+    /* Sombras estandarizadas */
+    --shadow-soft: 0 4px 15px rgba(0,0,0,0.02);
+    --shadow-medium: 0 4px 20px rgba(0,0,0,0.04);
+    --shadow-heavy: 0 10px 25px rgba(0,0,0,0.06);
+
+    /* Bordes */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 50px;
+
+    /* Transiciones */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+
+    /* Contenedores */
+    --container-width: 1300px;
+    --section-spacing: 4rem;
+
+        /* TIPOGRAFÍA */
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fw-extrabold: 800;
+
+    /* TAMAÑOS */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-md: 1.1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 1.5rem;
+    --text-2xl: 2rem;
+    --text-3xl: 2.8rem;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    font-weight: var(--fw-extrabold);
+}
+
+h2 {
+    font-weight: var(--fw-bold);
+}
+
+h3 {
+    font-weight: var(--fw-semibold);
+}
+
+p {
+    line-height: 1.7;
+}
+

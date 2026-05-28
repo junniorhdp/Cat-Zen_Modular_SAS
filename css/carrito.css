@@ -1,0 +1,80 @@
+/* =========================================================
+   CARRITO
+========================================================= */
+
+.sidebar-carrito {
+    position: sticky;
+    top: 90px;
+    width: 360px;
+    align-self: flex-start;
+    display: none;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    background-color: var(--blanco);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.carrito-vacio {
+    padding: 2rem 0;
+    text-align: center;
+    color: var(--gris-ayuda);
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid #EEE;
+}
+
+.item-detalles h4 {
+    font-size: 0.95rem;
+}
+
+.item-detalles p {
+    color: var(--verde-bosque);
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.controles-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-cantidad {
+    width: 24px;
+    height: 24px;
+    border: 1px solid #DDD;
+    border-radius: 4px;
+    background-color: var(--arena-claro);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.totales-carrito {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--arena-claro);
+    font-size: 0.95rem;
+}
+
+.totales-fila {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.nota-advertencia {
+    display: none;
+    margin-top: 1rem;
+    padding: 1rem;
+    border-left: 4px solid var(--alerta-naranja);
+    border-radius: 6px;
+    background-color: #FFF3CD;
+    color: #664D03;
+    font-size: 0.85rem;
+}

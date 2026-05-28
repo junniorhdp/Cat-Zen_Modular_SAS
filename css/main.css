@@ -1,0 +1,13 @@
+@import url('./variables.css');
+@import url('./global.css');
+@import url('./header.css');
+@import url('./hero.css');
+@import url('./buttons.css');
+@import url('./sections.css');
+@import url('./productos.css');
+@import url('./simulador.css');
+@import url('./carrito.css');
+@import url('./soporte.css');
+@import url('./footer.css');
+@import url('./responsive.css');
+@import url('./sections/hero.css');
